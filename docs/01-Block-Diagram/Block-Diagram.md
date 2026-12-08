@@ -8,4 +8,4 @@ My subsystem is responsible for measuring pet food weight and height. The system
 
 The diagram also identifies the major components, manufacturer part numbers, microcontroller peripherals, signal types, signal directions, power requirements, and the connection to the team interface.
 
-![Connor Block Diagram](./updated%20block.png)
+![Connor Block Diagram](block%20diagram%20final.png)
