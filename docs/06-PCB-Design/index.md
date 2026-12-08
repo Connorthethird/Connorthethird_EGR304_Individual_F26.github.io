@@ -1,22 +1,27 @@
 
-# PCB Design
+## Physical PCB Before Population
 
-## Individual Subsystem PCB — EGR 304
+The following photographs show the manufactured PCB before 
+the components were installed and soldered.
 
-This page documents my custom PCB design using KiCad.
+### Blank PCB — Front
 
-## Front PCB Layout
+![Blank PCB Front](assets/IMG_2888.jpeg)
 
-Front copper layer (F.Cu).
+### Blank PCB — Back
 
-## Back PCB Layout
+![Blank PCB Back](assets/IMG_2889.jpeg)
 
-Back copper layer (B.Cu).
+## Final Assembled PCB
 
-## PCB Design Files
+The following photographs show the assembled PCB with the 
+microcontroller, operational amplifier, voltage regulator, 
+fuse, resistors, capacitors, LED, pushbutton, and load cell.
 
-Downloadable PCB PDFs, KiCad project files, and Gerber files.
+### Soldered PCB — Front
 
-## Design Rule Check
+![Soldered PCB Front](assets/IMG_3304.jpeg)
 
-PCB design verification and DRC results.
+### Soldered PCB — Back
+
+![Soldered PCB Back](assets/IMG_3305.jpeg)
