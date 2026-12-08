@@ -20,7 +20,7 @@ the final PCB design generated using KiCad.
 
 ### Front PCB Design
 
-![Front PCB Design](PCB_front.jpeg)
+![Front PCB Design](PCB_front.png)
 
 ### Back PCB Design
 
