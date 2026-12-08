@@ -830,6 +830,48 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#individual-subsystem-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Individual Subsystem PCB
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-ecad-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final ECAD Design
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Final ECAD Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#front-pcb-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Front PCB Design
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#back-pcb-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Back PCB Design
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#physical-pcb-before-population" class="md-nav__link">
     <span class="md-ellipsis">
       Physical PCB Before Population
@@ -895,6 +937,33 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#pcb-design-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      PCB Design Decisions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pcb-design-and-manufacturing-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      PCB Design and Manufacturing Files
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pcb-design-conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      PCB Design Conclusion
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -920,21 +989,76 @@
 
 <h1 id="pcb-design">PCB Design</h1>
 <p><strong>Connor Erwin | EGR 304 | Team 101</strong></p>
+<h2 id="individual-subsystem-pcb">Individual Subsystem PCB</h2>
+<p>The custom two-layer PCB was designed using KiCad for the
+weight-sensing subsystem of Team 101's Automatic Pet Food
+Dispenser.</p>
+<p>The PCB integrates the PIC18F57Q43 Curiosity Nano,
+MCP6004 operational amplifier, voltage regulator,
+fuse, load cell, and subsystem communication connections.</p>
+<h2 id="final-ecad-design">Final ECAD Design</h2>
+<p>The following 3D renderings show the front and back of
+the final PCB design generated using KiCad.</p>
+<h3 id="front-pcb-design">Front PCB Design</h3>
+<p><img alt="Front PCB Design" src="PCB_front.jpeg" /></p>
+<h3 id="back-pcb-design">Back PCB Design</h3>
+<p><img alt="Back PCB Design" src="PCB_Back.png" /></p>
 <h2 id="physical-pcb-before-population">Physical PCB Before Population</h2>
 <p>The following photographs show the manufactured PCB before
-the components were installed and soldered.</p>
+the components were installed and soldered. The board
+includes copper traces, through-hole mounting locations,
+component labels, and test points.</p>
 <h3 id="blank-pcb-front">Blank PCB — Front</h3>
 <p><img alt="Blank PCB Front" src="IMG_2888.jpeg" /></p>
 <h3 id="blank-pcb-back">Blank PCB — Back</h3>
 <p><img alt="Blank PCB Back" src="IMG_2889.jpeg" /></p>
 <h2 id="final-assembled-pcb">Final Assembled PCB</h2>
-<p>The following photographs show the assembled PCB with the
-microcontroller, operational amplifier, voltage regulator,
-fuse, resistors, capacitors, LED, pushbutton, and load cell.</p>
+<p>The following photographs show the final assembled PCB
+with the microcontroller, operational amplifier,
+voltage regulator, fuse, resistors, capacitors,
+LED, pushbutton, connectors, and load cell.</p>
 <h3 id="soldered-pcb-front">Soldered PCB — Front</h3>
 <p><img alt="Soldered PCB Front" src="IMG_3304.jpeg" /></p>
 <h3 id="soldered-pcb-back">Soldered PCB — Back</h3>
 <p><img alt="Soldered PCB Back" src="IMG_3305.jpeg" /></p>
+<h2 id="pcb-design-decisions">PCB Design Decisions</h2>
+<p>The PCB was designed using a two-layer configuration
+to provide sufficient space for routing power,
+analog signals, and digital connections.</p>
+<p>Ground copper pours were incorporated on the front
+and back layers to provide ground return paths
+and help reduce electrical interference.</p>
+<p>Through-hole components were selected to simplify
+manual assembly, soldering, troubleshooting,
+and component replacement.</p>
+<p>Three test points were incorporated into the design
+to provide accessible locations for electrical
+measurements and troubleshooting.</p>
+<p>The power regulation circuitry converts the 9 V
+input supply to 5 V for the subsystem components.
+The MCP6004 operational amplifier conditions the
+signal from the load cell for processing by the
+PIC18F57Q43 microcontroller.</p>
+<h2 id="pcb-design-and-manufacturing-files">PCB Design and Manufacturing Files</h2>
+<p>The following files provide the engineering design
+and manufacturing documentation for the PCB.</p>
+<ul>
+<li><a href="Connor101_KiCad_Project.zip">Download Final KiCad Project</a></li>
+<li><a href="Connor101_Gerbers.zip">Download Final Gerber and Drill Files</a></li>
+</ul>
+<h2 id="pcb-design-conclusion">PCB Design Conclusion</h2>
+<p>The custom PCB provides a centralized hardware platform
+for the weight-sensing subsystem. Integrating the
+microcontroller, power regulation, and analog signal
+conditioning circuitry onto a single board reduces
+external wiring and supports integration with the
+automatic pet food dispenser.</p>
+<p>The final assembled board also incorporates additional
+wiring connections and a cartridge fuse. The experience
+of designing, manufacturing, and assembling this PCB
+provided practical knowledge of circuit design,
+component placement, routing, soldering, and
+hardware integration.</p>
 
 
 
